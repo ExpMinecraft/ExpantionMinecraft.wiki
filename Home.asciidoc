@@ -1,3 +1,9 @@
+image::https://imagizer.imageshack.com/img923/4527/umJ9FQ.png[logo]
+
+
+----
+Bienvenue sur le Wiki officiel de Expantion Minecraft, un mod minecraft réalisé pour amélioré l'univers du jeu. 
+----
 
 
 
@@ -5,5 +11,9 @@
 
 
 
-Bienvenue sur le Wiki officiel de Expantion Minecraft, un mod minecraft réalisé par Deadredghost et Black_Crafteur.
+
+
+
+
+Le mod est en cour de trvail....
 
